@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before: typical AI-generated landing page</title>
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: Inter, system-ui, sans-serif; background: #0b0614; color: #fff; overflow-x: hidden; }
+  .blob { position: absolute; width: 520px; height: 520px; border-radius: 50%; filter: blur(120px); opacity: .55; z-index: 0; }
+  .b1 { background: #8b5cf6; top: -160px; left: -120px; }
+  .b2 { background: #ec4899; top: 120px; right: -160px; }
+  nav { position: relative; z-index: 1; display: flex; justify-content: space-between; align-items: center; padding: 22px 50px; }
+  .logo { font-weight: 900; font-size: 26px; background: linear-gradient(90deg,#a78bfa,#f472b6); -webkit-background-clip: text; color: transparent; }
+  nav a { color: #c4b5fd; margin-left: 26px; text-decoration: none; font-size: 15px; }
+  .hero { position: relative; z-index: 1; text-align: center; padding: 90px 20px 70px; }
+  .badge { display: inline-block; padding: 7px 15px; border-radius: 999px; background: rgba(139,92,246,.2); border: 1px solid rgba(167,139,250,.5); font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: #ddd6fe; box-shadow: 0 0 24px rgba(139,92,246,.6); }
+  h1 { font-size: 68px; font-weight: 900; letter-spacing: -.04em; line-height: 1.05; margin: 26px auto 22px; max-width: 900px; background: linear-gradient(90deg,#fff,#c4b5fd,#f9a8d4); -webkit-background-clip: text; color: transparent; }
+  .sub { font-size: 20px; color: #c4b5fd; max-width: 640px; margin: 0 auto 38px; line-height: 1.6; }
+  .cta { display: inline-block; padding: 17px 38px; border-radius: 14px; font-weight: 800; font-size: 17px; color: #fff; text-decoration: none; background: linear-gradient(135deg,#7c3aed,#db2777); box-shadow: 0 0 40px rgba(219,39,119,.55); }
+  .cta2 { margin-left: 14px; color: #fff; padding: 17px 30px; border-radius: 14px; border: 1px solid rgba(255,255,255,.3); text-decoration: none; backdrop-filter: blur(10px); background: rgba(255,255,255,.08); }
+  .stats { position: relative; z-index: 1; display: flex; justify-content: center; gap: 60px; margin-top: 30px; }
+  .stats div { font-size: 34px; font-weight: 900; }
+  .stats span { display: block; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: #a78bfa; font-weight: 600; }
+  .features { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3,1fr); gap: 26px; max-width: 1100px; margin: 80px auto; padding: 0 20px; }
+  .card { padding: 34px 28px; border-radius: 22px; background: rgba(255,255,255,.06); border: 1px solid rgba(167,139,250,.35); backdrop-filter: blur(14px); text-align: center; box-shadow: 0 10px 40px rgba(124,58,237,.25); transition: transform .3s; }
+  .card:hover { transform: scale(1.05); }
+  .icon { font-size: 40px; }
+  .card h3 { font-size: 21px; font-weight: 800; margin: 14px 0 10px; }
+  .card p { color: #c4b5fd; line-height: 1.6; font-size: 15px; }
+</style>
+</head>
+<body>
+  <div class="blob b1"></div><div class="blob b2"></div>
+  <nav><div class="logo">Tallyflow ✨</div><div><a href="#">Features</a><a href="#">Pricing</a><a href="#">Login</a></div></nav>
+  <section class="hero">
+    <span class="badge">🚀 New: AI-powered invoicing</span>
+    <h1>Supercharge Your Invoicing With AI Magic</h1>
+    <p class="sub">Unlock seamless, effortless billing that revolutionizes how freelancers get paid. Elevate your workflow to the next level!</p>
+    <a class="cta" href="#">Get Started Free 🚀</a><a class="cta2" href="#">Watch Demo</a>
+    <div class="stats"><div>10K+<span>Happy users</span></div><div>99%<span>Satisfaction</span></div><div>$1M+<span>Invoiced</span></div></div>
+  </section>
+  <section class="features">
+    <div class="card"><div class="icon">⚡</div><h3>Lightning Fast</h3><p>Create stunning invoices in seconds with our cutting-edge AI engine.</p></div>
+    <div class="card"><div class="icon">🔒</div><h3>Bank-Level Security</h3><p>Your data is protected with enterprise-grade, military-grade encryption.</p></div>
+    <div class="card"><div class="icon">📊</div><h3>Powerful Analytics</h3><p>Unlock game-changing insights that supercharge your business growth.</p></div>
+  </section>
+</body>
+</html>

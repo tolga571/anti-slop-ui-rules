@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After: the same page with the rules applied</title>
+<style>
+  :root {
+    --bg: #f7f6f3; --surface: #ffffff; --text: #1c1b19; --muted: #6b6862;
+    --line: rgba(28, 27, 25, .10); --accent: #1f6f5b; --accent-ink: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: Inter, system-ui, sans-serif; background: var(--bg); color: var(--text); font-size: 16px; line-height: 1.5; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; justify-content: space-between; align-items: center; height: 64px; border-bottom: 1px solid var(--line); }
+  .logo { font-weight: 600; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+  .mark { width: 20px; height: 20px; border-radius: 4px; background: var(--accent); }
+  nav a { color: var(--muted); margin-left: 24px; text-decoration: none; font-size: 14px; }
+  .hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: center; padding: 80px 0 64px; }
+  h1 { font-size: 40px; font-weight: 500; line-height: 1.15; letter-spacing: -.01em; margin-bottom: 16px; }
+  .sub { font-size: 17px; color: var(--muted); max-width: 480px; margin-bottom: 32px; }
+  .actions { display: flex; gap: 12px; align-items: center; }
+  .btn { display: inline-flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 8px; font-size: 15px; font-weight: 500; text-decoration: none; }
+  .primary { background: var(--accent); color: var(--accent-ink); }
+  .secondary { color: var(--text); border: 1px solid var(--line); background: var(--surface); }
+  .note { font-size: 13px; color: var(--muted); margin-top: 16px; }
+  .invoice { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; font-size: 14px; }
+  .inv-head { display: flex; justify-content: space-between; margin-bottom: 20px; }
+  .inv-head b { font-weight: 500; }
+  .pill { font-size: 12px; padding: 4px 8px; border-radius: 4px; background: #e8f1ee; color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  td { padding: 8px 0; border-top: 1px solid var(--line); }
+  td:last-child { text-align: right; }
+  .total td { font-weight: 500; font-size: 16px; }
+  .muted { color: var(--muted); }
+  .features { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 24px; padding: 48px 0 96px; border-top: 1px solid var(--line); }
+  .features h3 { font-size: 16px; font-weight: 500; margin-bottom: 8px; }
+  .features p { font-size: 15px; color: var(--muted); }
+  .lead h3 { font-size: 20px; }
+  @media (max-width: 760px) {
+    .hero, .features { grid-template-columns: 1fr; }
+    h1 { font-size: 32px; }
+    nav a:not(:last-child) { display: none; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav><div class="logo"><span class="mark"></span>Tallyflow</div><div><a href="#">Features</a><a href="#">Pricing</a><a href="#">Log in</a></div></nav>
+    <section class="hero">
+      <div>
+        <h1>Send an invoice in two minutes and see when it gets paid</h1>
+        <p class="sub">Tallyflow drafts invoices from your tracked hours, sends reminders before the due date, and shows what each client still owes.</p>
+        <div class="actions"><a class="btn primary" href="#">Create your first invoice</a><a class="btn secondary" href="#">See a sample</a></div>
+        <p class="note">Free for up to 5 clients. No card needed.</p>
+      </div>
+      <div class="invoice" aria-label="Sample invoice">
+        <div class="inv-head"><div><b>Invoice 0142</b><div class="muted">Northwind Studio</div></div><span class="pill">Due in 6 days</span></div>
+        <table>
+          <tr><td>Design review, 6 h</td><td>$540.00</td></tr>
+          <tr><td>Landing page build, 14 h</td><td>$1,260.00</td></tr>
+          <tr><td class="muted">Tax 8%</td><td class="muted">$144.00</td></tr>
+          <tr class="total"><td>Total</td><td>$1,944.00</td></tr>
+        </table>
+      </div>
+    </section>
+    <section class="features">
+      <div class="lead"><h3>Invoices from your hours</h3><p>Pick a client and a date range. Tracked time becomes line items with your rate, and you edit anything before sending.</p></div>
+      <div><h3>Reminders you don't write</h3><p>A polite note goes out 3 days before and 1 day after the due date.</p></div>
+      <div><h3>Who owes what</h3><p>One list of open invoices, sorted by how late they are.</p></div>
+    </section>
+  </div>
+</body>
+</html>
