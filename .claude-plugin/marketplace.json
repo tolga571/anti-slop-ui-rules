@@ -1,0 +1,17 @@
+{
+  "name": "anti-slop-ui-rules",
+  "owner": {
+    "name": "tolga571"
+  },
+  "metadata": {
+    "description": "UI rules that stop coding agents from producing AI-looking interfaces (spacing, color, icons, copy, type, layout, details and motion)."
+  },
+  "plugins": [
+    {
+      "name": "anti-slop-ui",
+      "source": "./plugins/anti-slop-ui",
+      "description": "UI rules that stop coding agents from producing AI-looking interfaces (spacing, color, icons, copy, type, layout, details and motion).",
+      "version": "1.1.0"
+    }
+  ]
+}

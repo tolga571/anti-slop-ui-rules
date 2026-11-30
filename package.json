@@ -1,0 +1,12 @@
+{
+  "name": "anti-slop-ui-rules",
+  "version": "1.1.0",
+  "private": true,
+  "description": "UI rules that stop coding agents from producing AI-looking interfaces.",
+  "license": "CC-BY-4.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  }
+}

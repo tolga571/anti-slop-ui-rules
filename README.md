@@ -10,19 +10,41 @@ Same product, same sections. The left page shows the patterns coding agents prod
 
 ## Install (30 seconds)
 
-Run this in your project root:
+Pick your tool. Every command runs from your project root.
+
+**Claude Code** (as a plugin, so it works in every project):
+
+```
+/plugin install anti-slop-ui --marketplace tolga571/anti-slop-ui-rules
+```
+
+**Cursor**:
+
+```bash
+mkdir -p .cursor/rules && curl -fsSL -o .cursor/rules/anti-slop-ui.mdc https://raw.githubusercontent.com/tolga571/anti-slop-ui-rules/main/rules/cursor/anti-slop-ui.mdc
+```
+
+**Windsurf**:
+
+```bash
+mkdir -p .windsurf/rules && curl -fsSL -o .windsurf/rules/anti-slop-ui.md https://raw.githubusercontent.com/tolga571/anti-slop-ui-rules/main/rules/windsurf/anti-slop-ui.md
+```
+
+**GitHub Copilot** (applies to UI files only):
+
+```bash
+mkdir -p .github/instructions && curl -fsSL -o .github/instructions/anti-slop-ui.instructions.md https://raw.githubusercontent.com/tolga571/anti-slop-ui-rules/main/rules/copilot/anti-slop-ui.instructions.md
+```
+
+**Codex, Zed, Jules or anything that reads `AGENTS.md`**:
 
 ```bash
 curl -fsSL -o AGENTS.md https://raw.githubusercontent.com/tolga571/anti-slop-ui-rules/main/AGENTS.md
 ```
 
-Already have an `AGENTS.md`? Paste the rules under a `## UI` heading in it instead of overwriting it.
+Already have an `AGENTS.md`? Paste the rules under a `## UI` heading in it instead of overwriting it. For any other tool, paste [`AGENTS.md`](AGENTS.md) into its custom instructions.
 
-| Tool | What to do |
-| --- | --- |
-| Codex, Cursor, Copilot, Windsurf, Zed, Jules | They read `AGENTS.md` from the project root. Nothing else to do. |
-| Claude Code | Add a `CLAUDE.md` containing the line `@AGENTS.md` (or copy the one in this repo). |
-| Anything else | Paste `AGENTS.md` into the tool's custom instructions. |
+All tool files are generated from `AGENTS.md` by `node scripts/build.mjs`, so they never drift apart.
 
 ## What the rules cover
 
