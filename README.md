@@ -6,7 +6,7 @@ One file that stops Claude Code, Cursor, Codex and Copilot from building purple-
 | --- | --- |
 | ![Before: purple gradient hero, emoji badges, hype copy](gallery/landing-before-desktop.png) | ![After: calm layout, one accent, real sample data](gallery/landing-after-desktop.png) |
 
-Same product, same sections. The left page shows the patterns coding agents produce by default, recreated by hand. The right page follows the rules in [`AGENTS.md`](AGENTS.md). Both pages are in [`examples/landing`](examples/landing) so you can open them yourself.
+Same product, same sections. The left page shows the patterns coding agents produce by default, recreated by hand. The right page follows the rules in [`AGENTS.md`](AGENTS.md). Open them live: [before](https://tolga571.github.io/anti-slop-ui-rules/examples/landing/before.html) · [after](https://tolga571.github.io/anti-slop-ui-rules/examples/landing/after.html). Try both at phone width too.
 
 ## Install (30 seconds)
 
