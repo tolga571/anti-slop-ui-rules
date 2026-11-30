@@ -46,6 +46,8 @@ Already have an `AGENTS.md`? Paste the rules under a `## UI` heading in it inste
 
 All tool files are generated from `AGENTS.md` by `node scripts/build.mjs`, so they never drift apart.
 
+Prefer a single download? [Get the pack on Gumroad](https://jumpertheme.gumroad.com/l/anti-slop-ui-rules) for free and you'll get an email when the rules change.
+
 ## What the rules cover
 
 Eight passes, in the order that fixes the most with the least work:
