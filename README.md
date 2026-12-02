@@ -69,9 +69,12 @@ The file ends with a checklist the agent runs before it says it's done, and it t
 - If your project has a design system, keep it. The rules say the existing system wins.
 - Rules shape the output; they don't replace looking at it. Open the page at 375px and in dark mode before you ship.
 
-## Want a finished UI to start from?
+## Want a finished UI or deterministic agent hooks?
 
-[QuietCraft UI Pro](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro) is a React 19 + Tailwind v4 dashboard kit built with these rules: light and dark tokens, data table, command palette, charts and modals, plus the rules files already wired in. The rules in this repo are free and stay free.
+- **[QuietCraft UI Pro](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro)** — React 19 + Tailwind v4 dashboard kit built with these rules: light and dark tokens, data table, command palette, charts and modals, plus the rules files already wired in.
+- **[AgentGuardrails Pro](https://jumpertheme.gumroad.com/l/agent-guardrails-pro)** — Deterministic Node.js `PreToolUse` security/scope hooks (`.env`, private keys, `git reset --hard`) + bounded `Stop` test verification gate (`MAX_RETRIES=2`) + [free MIT `agent-context-audit` CLI](https://github.com/tolga571/agent-context-audit).
+
+The rules in this repo are free and stay free.
 
 ## Contributing
 
