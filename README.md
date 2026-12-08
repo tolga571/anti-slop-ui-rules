@@ -71,10 +71,14 @@ The file ends with a checklist the agent runs before it says it's done, and it t
 
 ## Want a finished UI or deterministic agent hooks?
 
-- **[QuietCraft UI Pro](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro)** — React 19 + Tailwind v4 dashboard kit built with these rules: light and dark tokens, data table, command palette, charts and modals, plus the rules files already wired in.
-- **[AgentGuardrails Pro](https://jumpertheme.gumroad.com/l/agent-guardrails-pro)** — Deterministic Node.js `PreToolUse` security/scope hooks (`.env`, private keys, `git reset --hard`) + bounded `Stop` test verification gate (`MAX_RETRIES=2`) + [free MIT `agent-context-audit` CLI](https://github.com/tolga571/agent-context-audit).
+The rules in this repo are free and stay free. If you want production-ready kits built with the same craft:
 
-The rules in this repo are free and stay free.
+- **[Craft UI & Design Pack ($39 — save $14)](https://jumpertheme.gumroad.com/l/craft-ui-design-pack)** — `QuietCraft UI Pro` + `DeckForge Studio` together.
+- **[QuietCraft UI Pro ($24)](https://jumpertheme.gumroad.com/l/quietcraft-ui-pro)** — React 19 + Tailwind v4 dashboard kit built with these rules: light and dark tokens, data table, command palette, charts and modals, plus the rules files already wired in.
+- **[DeckForge Studio ($29)](https://jumpertheme.gumroad.com/l/deckforge-studio)** — Local-first editorial carousel and social thread studio (PNG, PDF, ZIP export in the browser).
+- **[AgentGuardrails Pro ($19)](https://jumpertheme.gumroad.com/l/agent-guardrails-pro)** — Deterministic Node.js `PreToolUse` security/scope hooks (`.env`, private keys, `git reset --hard`) + bounded `Stop` test verification gate (`MAX_RETRIES=2`) + [free MIT `agent-context-audit` CLI](https://github.com/tolga571/agent-context-audit).
+
+Use code `FIRST20` at checkout for 20% off (first 50 buyers).
 
 ## Contributing
 
